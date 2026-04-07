@@ -4,6 +4,10 @@ A full-stack, browser-based Digital Audio Workstation (DAW) built with React and
 
 ---
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Donorone35/FluxStudio-Web-Based-Digital-Audio-Workstation/main/assets/Workstation_img.png" width="900"/>
+</p>
+
 ## 📖 Overview
 
 FluxStudio is a modern web DAW designed to bring core music production workflows directly into the browser. It combines a real-time audio engine powered by the Web Audio API with a full-stack architecture for authentication, project management, and persistent storage.
