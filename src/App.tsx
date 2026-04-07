@@ -4,7 +4,6 @@ import { ProtectedRoute } from './components/ProtectedRoute';
 import { Login } from './pages/Login';
 import { Dashboard } from './pages/Dashboard';
 import { Studio } from './pages/Studio';
-import { Recognition } from './pages/Recognition';
 import { Projects } from './pages/Projects';
 import { Settings } from './pages/Settings';
 
@@ -27,14 +26,6 @@ function App() {
             element={
               <ProtectedRoute>
                 <Studio />
-              </ProtectedRoute>
-            }
-          />
-          <Route
-            path="/recognition"
-            element={
-              <ProtectedRoute>
-                <Recognition />
               </ProtectedRoute>
             }
           />

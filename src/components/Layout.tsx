@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
-import { Menu, X, LayoutDashboard, Music, Mic, FolderOpen, Settings, LogOut } from 'lucide-react';
+import { Menu, X, LayoutDashboard, Music, FolderOpen, Settings, LogOut } from 'lucide-react';
 import { useAuth } from '../contexts/AuthContext';
 
 interface LayoutProps {
@@ -21,7 +21,6 @@ export function Layout({ children }: LayoutProps) {
   const menuItems = [
     { path: '/dashboard', label: 'Dashboard', icon: LayoutDashboard },
     { path: '/studio', label: 'DAW Studio', icon: Music },
-    { path: '/recognition', label: 'Music Recognition', icon: Mic },
     { path: '/projects', label: 'Projects', icon: FolderOpen },
     { path: '/settings', label: 'Settings', icon: Settings },
   ];
